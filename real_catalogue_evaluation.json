@@ -1,0 +1,128 @@
+{
+  "dataset": "Manual prototype relevance labels for real ChatterBox titles",
+  "scope": "Eight structured queries on a fresh demo catalogue. Labels are author-assigned and may omit other relevant items. This measures ranking, excluding language understanding.",
+  "query_count": 8,
+  "cases": [
+    {
+      "id": "Rocket launch and how rockets work",
+      "preferences": {
+        "age": 10,
+        "kind": "video",
+        "topics": [
+          "space",
+          "engineering"
+        ]
+      },
+      "relevant": [
+        "real-nasa-launching-into-space"
+      ]
+    },
+    {
+      "id": "Learn about nebulae or eclipses",
+      "preferences": {
+        "age": 10,
+        "kind": "video",
+        "topics": [
+          "space"
+        ]
+      },
+      "relevant": [
+        "real-nasa-nebula",
+        "real-nasa-eclipse-snap"
+      ]
+    },
+    {
+      "id": "A story about going to the Moon",
+      "preferences": {
+        "age": 8,
+        "kind": "book",
+        "topics": [
+          "space"
+        ]
+      },
+      "relevant": [
+        "real-midnight-on-the-moon"
+      ]
+    },
+    {
+      "id": "Ocean adventure with dolphins",
+      "preferences": {
+        "age": 8,
+        "kind": "book",
+        "topics": [
+          "ocean",
+          "adventure"
+        ]
+      },
+      "relevant": [
+        "real-dolphins-at-daybreak"
+      ]
+    },
+    {
+      "id": "Animal adventures with dinosaurs or rainforest animals",
+      "preferences": {
+        "age": 7,
+        "kind": "book",
+        "topics": [
+          "animals",
+          "adventure"
+        ]
+      },
+      "relevant": [
+        "real-dinosaurs-before-dark",
+        "real-afternoon-on-the-amazon"
+      ]
+    },
+    {
+      "id": "A story with a robot and wild animals",
+      "preferences": {
+        "age": 10,
+        "kind": "book",
+        "topics": [
+          "engineering",
+          "animals"
+        ]
+      },
+      "relevant": [
+        "real-wild-robot"
+      ]
+    },
+    {
+      "id": "Learn about worms and their habitat",
+      "preferences": {
+        "age": 7,
+        "kind": "video",
+        "topics": [
+          "animals"
+        ]
+      },
+      "relevant": [
+        "combined-f1bc6526f6696075"
+      ]
+    },
+    {
+      "id": "Learn about Earth’s water and oceans",
+      "preferences": {
+        "age": 9,
+        "kind": "video",
+        "topics": [
+          "ocean",
+          "nature"
+        ]
+      },
+      "relevant": [
+        "real-nasa-water"
+      ]
+    }
+  ],
+  "topic_overlap_baseline": {
+    "precision_at_3": 0.4167,
+    "recall_at_3": 1.0,
+    "ndcg_at_3": 0.8977
+  },
+  "ann": {
+    "precision_at_3": 0.375,
+    "recall_at_3": 0.9375,
+    "ndcg_at_3": 0.8211
+  }
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatterBox</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='chatterbox.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/"><img class="brand-mark" src="{{ url_for('static', filename='chatterbox.png') }}" width="40" height="40" alt="">ChatterBox</a>
+      <nav aria-label="Main navigation">
+        <button data-page="chat" aria-current="page">Chat</button>
+        <button data-page="browse">Browse</button>
+        <a id="account-tab" data-page="account" href="{{ '/#account' if g.user else '/sign-in' }}">{{ 'Account' if g.user else 'Sign in' }}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p id="notice" role="status"></p>
+    <section id="chat" class="page">
+      <header class="intro">
+        <h1>Find your next favourite.</h1>
+        <p>Tell me what you like. I’ll help you find a book or video for your age.</p>
+      </header>
+      <div class="surface chat-box">
+        <div class="conversation" id="conversation" role="log" aria-label="Conversation"></div>
+        <div class="quick" aria-label="Example messages">
+          <button type="button" data-prompt="Show me space videos">Space videos</button>
+          <button type="button" data-prompt="Find me animal books">Animal books</button>
+          <button type="button" data-prompt="Show me a mystery">Mysteries</button>
+        </div>
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="message">Message</label>
+          <input id="message" name="message" placeholder="Try: I’m 9 and I like space" maxlength="400" required>
+          <button class="primary" type="submit">Send</button>
+        </form>
+        <button id="reset" class="text-button">Start a new chat</button>
+      </div>
+    </section>
+
+    <section id="browse" class="page" hidden>
+      <header class="intro"><h1>Browse books and videos</h1></header>
+      <form id="browse-form" class="filters" role="search">
+        <label class="search-field"><span class="sr-only">Search by title or topic</span><input name="q" type="search" placeholder="Search by title or topic"></label>
+        <fieldset class="format-filter">
+          <legend class="sr-only">Content type</legend>
+          <label><input type="radio" name="kind" value="either" checked><span>All</span></label>
+          <label><input type="radio" name="kind" value="book"><span>Books</span></label>
+          <label><input type="radio" name="kind" value="video"><span>Videos</span></label>
+        </fieldset>
+        <label class="age-field"><span class="sr-only">Age</span><select name="age"><option value="">All ages</option>{% for age in range(6,13) %}<option value="{{ age }}">Age {{ age }}</option>{% endfor %}</select></label>
+        <button class="primary">Find content</button>
+      </form>
+      <p id="catalogue-status" class="meta browse-status" role="status">Loading books and videos…</p>
+      <div id="catalogue"></div>
+    </section>
+
+    <section id="account" class="page" hidden>
+      <h1 class="sr-only">Your account</h1>
+      <div id="account-panel"></div>
+    </section>
+    <footer>Prototype catalogue · Sample titles are fictional and marked on each card.</footer>
+  </main>
+</body>
+</html>

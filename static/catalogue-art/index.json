@@ -1,0 +1,166 @@
+{
+  "b01": {
+    "illustration": "b01-illustration.webp",
+    "image": "b01-illustration.webp"
+  },
+  "b02": {
+    "illustration": "b02-illustration.webp",
+    "image": "b02-illustration.webp"
+  },
+  "b03": {
+    "illustration": "b03-illustration.webp",
+    "image": "b03-illustration.webp"
+  },
+  "b04": {
+    "illustration": "b04-illustration.webp",
+    "image": "b04-illustration.webp"
+  },
+  "b05": {
+    "illustration": "b05-illustration.webp",
+    "image": "b05-illustration.webp"
+  },
+  "b06": {
+    "illustration": "b06-illustration.webp",
+    "image": "b06-illustration.webp"
+  },
+  "b07": {
+    "illustration": "b07-illustration.webp",
+    "image": "b07-illustration.webp"
+  },
+  "b08": {
+    "illustration": "b08-illustration.webp",
+    "image": "b08-illustration.webp"
+  },
+  "v01": {
+    "illustration": "v01-illustration.webp",
+    "image": "v01-illustration.webp"
+  },
+  "v02": {
+    "illustration": "v02-illustration.webp",
+    "image": "v02-illustration.webp"
+  },
+  "v03": {
+    "illustration": "v03-illustration.webp",
+    "image": "v03-illustration.webp"
+  },
+  "v04": {
+    "illustration": "v04-illustration.webp",
+    "image": "v04-illustration.webp"
+  },
+  "v05": {
+    "illustration": "v05-illustration.webp",
+    "image": "v05-illustration.webp"
+  },
+  "v06": {
+    "illustration": "v06-illustration.webp",
+    "image": "v06-illustration.webp"
+  },
+  "v07": {
+    "illustration": "v07-illustration.webp",
+    "image": "v07-illustration.webp"
+  },
+  "v08": {
+    "illustration": "v08-illustration.webp",
+    "image": "v08-illustration.webp"
+  },
+  "x01": {
+    "illustration": "x01-illustration.webp",
+    "image": "x01-illustration.webp"
+  },
+  "x02": {
+    "illustration": "x02-illustration.webp",
+    "image": "x02-illustration.webp"
+  },
+  "x03": {
+    "illustration": "x03-illustration.webp",
+    "image": "x03-illustration.webp"
+  },
+  "x04": {
+    "illustration": "x04-illustration.webp",
+    "image": "x04-illustration.webp"
+  },
+  "combined-ec8e47d9de246878": {
+    "illustration": "combined-ec8e47d9de246878-illustration.webp",
+    "image": "combined-ec8e47d9de246878-illustration.webp"
+  },
+  "combined-a2ffcf0af62cc97a": {
+    "illustration": "combined-a2ffcf0af62cc97a-illustration.webp",
+    "image": "combined-a2ffcf0af62cc97a-illustration.webp"
+  },
+  "combined-463feacd051f08d6": {
+    "illustration": "combined-463feacd051f08d6-illustration.webp",
+    "image": "combined-463feacd051f08d6-illustration.webp"
+  },
+  "combined-115d8fa77a66f330": {
+    "illustration": "combined-115d8fa77a66f330-illustration.webp",
+    "image": "combined-115d8fa77a66f330-illustration.webp"
+  },
+  "combined-a61e2e3c5337f3a8": {
+    "illustration": "combined-a61e2e3c5337f3a8-illustration.webp",
+    "image": "combined-a61e2e3c5337f3a8-illustration.webp"
+  },
+  "combined-b377e7e9181b70c8": {
+    "illustration": "combined-b377e7e9181b70c8-illustration.webp",
+    "image": "combined-b377e7e9181b70c8-illustration.webp"
+  },
+  "combined-f6e0ddee87c6c00e": {
+    "illustration": "combined-f6e0ddee87c6c00e-illustration.webp",
+    "image": "combined-f6e0ddee87c6c00e-illustration.webp"
+  },
+  "combined-7a461cafac0d220b": {
+    "illustration": "combined-7a461cafac0d220b-illustration.webp",
+    "image": "combined-7a461cafac0d220b-illustration.webp"
+  },
+  "combined-2f93bba131e83947": {
+    "illustration": "combined-2f93bba131e83947-illustration.webp",
+    "image": "combined-2f93bba131e83947-illustration.webp"
+  },
+  "combined-d9a581d8ba7776a8": {
+    "illustration": "combined-d9a581d8ba7776a8-illustration.webp",
+    "image": "combined-d9a581d8ba7776a8-illustration.webp"
+  },
+  "combined-f1bc6526f6696075": {
+    "illustration": "combined-f1bc6526f6696075-illustration.webp",
+    "image": "combined-f1bc6526f6696075.jpg"
+  },
+  "real-wild-robot": {
+    "illustration": "real-wild-robot-illustration.webp",
+    "image": "real-wild-robot.jpg"
+  },
+  "real-dinosaurs-before-dark": {
+    "illustration": "real-dinosaurs-before-dark-illustration.webp",
+    "image": "real-dinosaurs-before-dark.jpg"
+  },
+  "real-midnight-on-the-moon": {
+    "illustration": "real-midnight-on-the-moon-illustration.webp",
+    "image": "real-midnight-on-the-moon.jpg"
+  },
+  "real-dolphins-at-daybreak": {
+    "illustration": "real-dolphins-at-daybreak-illustration.webp",
+    "image": "real-dolphins-at-daybreak.jpg"
+  },
+  "real-afternoon-on-the-amazon": {
+    "illustration": "real-afternoon-on-the-amazon-illustration.webp",
+    "image": "real-afternoon-on-the-amazon.jpg"
+  },
+  "real-nasa-launching-into-space": {
+    "illustration": "real-nasa-launching-into-space-illustration.webp",
+    "image": "real-nasa-launching-into-space-illustration.webp"
+  },
+  "real-nasa-nebula": {
+    "illustration": "real-nasa-nebula-illustration.webp",
+    "image": "real-nasa-nebula-illustration.webp"
+  },
+  "real-nasa-eclipse-snap": {
+    "illustration": "real-nasa-eclipse-snap-illustration.webp",
+    "image": "real-nasa-eclipse-snap-illustration.webp"
+  },
+  "real-nasa-water": {
+    "illustration": "real-nasa-water-illustration.webp",
+    "image": "real-nasa-water.png"
+  },
+  "real-nasa-blue-sky": {
+    "illustration": "real-nasa-blue-sky-illustration.webp",
+    "image": "real-nasa-blue-sky-illustration.webp"
+  }
+}

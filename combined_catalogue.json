@@ -1,0 +1,204 @@
+[
+  {
+    "id": "combined-ec8e47d9de246878",
+    "title": "Alice's Adventures in Wonderland",
+    "kind": "book",
+    "description": "A girl follows a white rabbit down a rabbit hole and finds a strange, nonsensical world.",
+    "topics": [
+      "fantasy",
+      "classic"
+    ],
+    "min_age": 8,
+    "max_age": 12,
+    "url": "https://www.gutenberg.org/ebooks/11",
+    "metadata": {
+      "author": "Lewis Carroll",
+      "published_year": 1865,
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-a2ffcf0af62cc97a",
+    "title": "Happy Jack",
+    "kind": "book",
+    "description": "A nature story by Thornton W. Burgess, who wrote many animal tales for young readers.",
+    "topics": [
+      "animals",
+      "nature"
+    ],
+    "min_age": 6,
+    "max_age": 9,
+    "url": "https://www.gutenberg.org/ebooks/13355",
+    "metadata": {
+      "author": "Thornton W. Burgess",
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-463feacd051f08d6",
+    "title": "A Apple Pie",
+    "kind": "book",
+    "description": "An illustrated alphabet rhyme book by Kate Greenaway.",
+    "topics": [
+      "alphabet",
+      "rhymes"
+    ],
+    "min_age": 6,
+    "max_age": 7,
+    "url": "https://www.gutenberg.org/ebooks/15809",
+    "metadata": {
+      "author": "Kate Greenaway",
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-115d8fa77a66f330",
+    "title": "Heidi",
+    "kind": "book",
+    "description": "An orphaned girl goes to live with her grandfather in the Swiss Alps.",
+    "topics": [
+      "classic",
+      "family",
+      "mountains"
+    ],
+    "min_age": 8,
+    "max_age": 12,
+    "url": "https://www.gutenberg.org/ebooks/20781",
+    "metadata": {
+      "author": "Johanna Spyri",
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-a61e2e3c5337f3a8",
+    "title": "Aesop's Fables",
+    "kind": "book",
+    "description": "A classic collection of short fables, many with animal characters, each ending in a lesson.",
+    "topics": [
+      "fables",
+      "animals",
+      "classic"
+    ],
+    "min_age": 6,
+    "max_age": 10,
+    "url": "https://www.gutenberg.org/ebooks/21",
+    "metadata": {
+      "author": "Aesop",
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-b377e7e9181b70c8",
+    "title": "Cecily Parsley's Nursery Rhymes",
+    "kind": "book",
+    "description": "Illustrated nursery rhymes by Beatrix Potter.",
+    "topics": [
+      "rhymes",
+      "classic"
+    ],
+    "min_age": 6,
+    "max_age": 8,
+    "url": "https://www.gutenberg.org/ebooks/23350",
+    "metadata": {
+      "author": "Beatrix Potter",
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-f6e0ddee87c6c00e",
+    "title": "Captain Boldheart",
+    "kind": "book",
+    "description": "A story by Charles Dickens.",
+    "topics": [
+      "classic"
+    ],
+    "min_age": 8,
+    "max_age": 12,
+    "url": "https://www.gutenberg.org/ebooks/23765",
+    "metadata": {
+      "author": "Charles Dickens",
+      "source": "project_gutenberg"
+    }
+  },
+  {
+    "id": "combined-7a461cafac0d220b",
+    "title": "American Fairy Tales",
+    "kind": "book",
+    "description": "A collection of fairy tales by L. Frank Baum, the author of The Wonderful Wizard of Oz.",
+    "topics": [
+      "fairy tales",
+      "classic"
+    ],
+    "min_age": 7,
+    "max_age": 11,
+    "url": "https://www.gutenberg.org/ebooks/4357",
+    "metadata": {
+      "author": "L. Frank Baum",
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-2f93bba131e83947",
+    "title": "Heroes, or Greek Fairy Tales for My Children",
+    "kind": "book",
+    "description": "Greek myths retold for young readers by Charles Kingsley.",
+    "topics": [
+      "myths",
+      "greek",
+      "classic"
+    ],
+    "min_age": 9,
+    "max_age": 12,
+    "url": "https://www.gutenberg.org/ebooks/677",
+    "metadata": {
+      "author": "Charles Kingsley",
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-d9a581d8ba7776a8",
+    "title": "Celtic Fairy Tales",
+    "kind": "book",
+    "description": "Fairy tales from Celtic folklore, collected and retold by Joseph Jacobs.",
+    "topics": [
+      "fairy tales",
+      "folklore"
+    ],
+    "min_age": 8,
+    "max_age": 12,
+    "url": "https://www.gutenberg.org/ebooks/7885",
+    "metadata": {
+      "author": "Joseph Jacobs",
+      "source": "project_gutenberg",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  },
+  {
+    "id": "combined-f1bc6526f6696075",
+    "title": "Worms Are Wonderful",
+    "kind": "video",
+    "description": "A SciShow Kids video about worms.",
+    "topics": [
+      "animals",
+      "worms",
+      "science"
+    ],
+    "min_age": 6,
+    "max_age": 10,
+    "url": "https://www.youtube.com/watch?v=l-zc_1vjLnI",
+    "metadata": {
+      "channel": "SciShow Kids",
+      "published_year": 2015,
+      "source": "youtube",
+      "age_basis": "Provisional demo range (not reviewed)"
+    }
+  }
+]

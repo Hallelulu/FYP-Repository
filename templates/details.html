@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ item.title }} | ChatterBox</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='chatterbox.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="{{ url_for('home') }}"><img class="brand-mark" src="{{ url_for('static', filename='chatterbox.png') }}" width="40" height="40" alt="">ChatterBox</a>
+      <nav aria-label="Main navigation">
+        <a href="{{ url_for('home', _anchor='chat') }}">Chat</a>
+        <a href="{{ url_for('home', age=age, kind=browse_kind, q=browse_query, genre=browse_genre, _anchor='browse') }}">Browse</a>
+        <a href="{{ '/#account' if g.user else '/sign-in' }}">{{ 'Account' if g.user else 'Sign in' }}</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <a class="back-link" href="{{ url_for('home', age=age, kind=browse_kind, q=browse_query, genre=browse_genre, _anchor='browse') }}">← Back to browsing</a>
+    <article class="surface detail">
+      <div class="media-placeholder detail-cover {{ item.kind }}-art">
+        <img src="{{ item.display.artwork }}" data-art-fallback="{{ item.display.fallback }}" alt="">
+      </div>
+      <div class="detail-body">
+        <span class="badge">{{ item.kind | capitalize }}</span>
+        <h1>{{ item.title }}</h1>
+        <div class="tags">
+          {% for topic in item.topics %}<span class="badge">{{ topic | capitalize }}</span>{% endfor %}
+          <span class="badge">Ages {{ item.min_age }}–{{ item.max_age }}</span>
+        </div>
+        <p>{{ item.description }}</p>
+        {% set missing = 'Fictional sample' if not item.url else 'Not listed by the source' %}
+        <section class="details-panel">
+          <h2>{{ item.kind | capitalize }} information</h2>
+          <dl class="detail-info">
+            <dt>Topics</dt><dd>{{ item.topics | join(', ') or 'Not listed' }}</dd>
+            <dt>Recommended ages</dt><dd>{{ item.min_age }}–{{ item.max_age }} years</dd>
+            <dt>Age guidance</dt>
+            <dd>
+              {% if item.metadata.age_source %}
+              <a href="{{ item.metadata.age_source }}" target="_blank" rel="noopener noreferrer">{{ item.metadata.age_source_label or 'Publisher age range' }}</a>
+              {% elif not item.url %}Sample age range for the prototype
+              {% else %}Reviewed catalogue age range. No separate guide linked.
+              {% endif %}
+            </dd>
+            {% if item.kind == 'video' %}
+            <dt>Creator / channel</dt><dd>{{ item.metadata.channel or missing }}</dd>
+            <dt>Published</dt><dd>{{ item.metadata.published_year or missing }}</dd>
+            <dt>Duration</dt><dd>{{ item.display.duration or (item.metadata.duration_minutes ~ ' minutes' if item.metadata.duration_minutes else missing) }}</dd>
+            {% else %}
+            <dt>Author</dt><dd>{{ item.metadata.author or missing }}</dd>
+            <dt>Publisher</dt><dd>{{ item.metadata.publisher or missing }}</dd>
+            <dt>Published</dt><dd>{{ item.metadata.published_year or missing }}</dd>
+            <dt>Pages</dt><dd>{{ item.metadata.pages or missing }}</dd>
+            <dt>ISBN</dt><dd>{{ item.metadata.isbn or missing }}</dd>
+            {% endif %}
+          </dl>
+        </section>
+        <section class="details-panel">
+          <h2>Source and review</h2>
+          <dl class="detail-info">
+            <dt>Data provider</dt><dd>{{ item.display.provider or 'ChatterBox sample catalogue' }}</dd>
+            <dt>Provider record ID</dt><dd>{{ item.display.record_id or ('Not listed' if item.url else item.id) }}</dd>
+            <dt>Source URL</dt>
+            <dd>{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.url }}</a>{% else %}Fictional sample{% endif %}</dd>
+            <dt>Review status</dt><dd>{{ 'Reviewed' if item.url else 'Fictional sample' }}</dd>
+            <dt>Reviewed by</dt><dd>{{ 'Catalogue team' if item.url else 'ChatterBox sample catalogue' }}</dd>
+            <dt>Review date</dt><dd>{{ item.review_date or ('Not recorded' if item.url else 'Sample record') }}</dd>
+          </dl>
+          {% if item.url %}
+          <a class="source-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Open {{ item.kind }} source</a>
+          {% if item.metadata.video_file %}
+          <a class="source-link" href="{{ item.metadata.video_file }}" target="_blank" rel="noopener noreferrer">Open video file (MP4)</a>
+          {% endif %}
+          {% endif %}
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

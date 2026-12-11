@@ -1,0 +1,256 @@
+[
+  [
+    "b01",
+    "The Moon Map",
+    "book",
+    "Two friends sketch a map of the Moon's craters.",
+    [
+      "space",
+      "adventure"
+    ],
+    1,
+    6,
+    9
+  ],
+  [
+    "b02",
+    "The Case of the Missing Moon Rock",
+    "book",
+    "A science club tracks clues from an observatory.",
+    [
+      "mystery",
+      "space"
+    ],
+    1,
+    9,
+    12
+  ],
+  [
+    "b03",
+    "A Fox in the Ferns",
+    "book",
+    "Follow a young fox through a woodland habitat.",
+    [
+      "animals",
+      "nature"
+    ],
+    1,
+    6,
+    9
+  ],
+  [
+    "b04",
+    "The Kelp Forest Quest",
+    "book",
+    "A dive team explores the animals in a kelp forest.",
+    [
+      "ocean",
+      "animals",
+      "adventure"
+    ],
+    1,
+    8,
+    12
+  ],
+  [
+    "b05",
+    "The Bridge Builders",
+    "book",
+    "A team designs a bridge with paper and string.",
+    [
+      "engineering"
+    ],
+    1,
+    8,
+    12
+  ],
+  [
+    "b06",
+    "Garden Detectives",
+    "book",
+    "Three friends follow clues to discover what ate their seedlings.",
+    [
+      "mystery",
+      "nature"
+    ],
+    1,
+    7,
+    11
+  ],
+  [
+    "b07",
+    "Circuits in the Clubhouse",
+    "book",
+    "A model robot helps a group investigate a broken switch.",
+    [
+      "engineering",
+      "mystery"
+    ],
+    1,
+    9,
+    12
+  ],
+  [
+    "b08",
+    "One Small Seed",
+    "book",
+    "A short illustrated journey from seed to flower.",
+    [
+      "nature"
+    ],
+    1,
+    6,
+    8
+  ],
+  [
+    "v01",
+    "Planets in Motion",
+    "video",
+    "An animation shows the planets orbiting the Sun.",
+    [
+      "space"
+    ],
+    1,
+    6,
+    10
+  ],
+  [
+    "v02",
+    "Build a Paper Rocket",
+    "video",
+    "A simple engineering demonstration with paper rockets.",
+    [
+      "engineering",
+      "space"
+    ],
+    1,
+    8,
+    12
+  ],
+  [
+    "v03",
+    "Coral Neighbours",
+    "video",
+    "An animated tour meets reef fish and tiny coral animals.",
+    [
+      "ocean",
+      "animals"
+    ],
+    1,
+    6,
+    10
+  ],
+  [
+    "v04",
+    "The Octopus Escape",
+    "video",
+    "An octopus solves problems as it explores a reef.",
+    [
+      "animals",
+      "ocean",
+      "adventure"
+    ],
+    1,
+    8,
+    12
+  ],
+  [
+    "v05",
+    "Night in the Forest",
+    "video",
+    "Meet nocturnal wildlife on a guided forest walk.",
+    [
+      "nature",
+      "animals"
+    ],
+    1,
+    7,
+    11
+  ],
+  [
+    "v06",
+    "Robots at Work",
+    "video",
+    "See how sensors help robots follow instructions.",
+    [
+      "engineering"
+    ],
+    1,
+    8,
+    12
+  ],
+  [
+    "v07",
+    "Mystery of the Tide Pool",
+    "video",
+    "Solve a shoreline puzzle by looking closely at tidal clues.",
+    [
+      "mystery",
+      "ocean"
+    ],
+    1,
+    7,
+    11
+  ],
+  [
+    "v08",
+    "How Big Is Space?",
+    "video",
+    "An illustrated tour compares distances in our solar system.",
+    [
+      "space",
+      "adventure"
+    ],
+    1,
+    10,
+    12
+  ],
+  [
+    "x01",
+    "Pending Space Clip",
+    "video",
+    "A fixture awaiting review.",
+    [
+      "space"
+    ],
+    0,
+    6,
+    12
+  ],
+  [
+    "x02",
+    "Unrated Space Clip",
+    "video",
+    "A fixture with missing age data.",
+    [
+      "space"
+    ],
+    1,
+    null,
+    12
+  ],
+  [
+    "x03",
+    "Older Audience Space Clip",
+    "video",
+    "A fixture for an older audience.",
+    [
+      "space"
+    ],
+    1,
+    13,
+    16
+  ],
+  [
+    "x04",
+    "Invalid Age Range",
+    "video",
+    "A fixture with reversed age bounds.",
+    [
+      "space"
+    ],
+    1,
+    12,
+    6
+  ]
+]
