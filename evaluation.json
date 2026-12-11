@@ -1,0 +1,16 @@
+{
+  "dataset": "author-assigned labels on fictional catalogue items",
+  "training_queries": 12,
+  "training_pairs": 48,
+  "held_out_queries": 6,
+  "topic_overlap_baseline": {
+    "precision_at_3": 0.5,
+    "recall_at_3": 0.8611,
+    "ndcg_at_3": 0.8862
+  },
+  "ann": {
+    "precision_at_3": 0.5556,
+    "recall_at_3": 0.9444,
+    "ndcg_at_3": 0.9475
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "train": [
+    {
+      "id": "train-1",
+      "preferences": {
+        "age": 8,
+        "kind": "either",
+        "topics": [
+          "space"
+        ]
+      },
+      "relevant": [
+        "b01",
+        "v01"
+      ]
+    },
+    {
+      "id": "train-2",
+      "preferences": {
+        "age": 11,
+        "kind": "either",
+        "topics": [
+          "space"
+        ]
+      },
+      "relevant": [
+        "v08"
+      ]
+    },
+    {
+      "id": "train-3",
+      "preferences": {
+        "age": 9,
+        "kind": "book",
+        "topics": [
+          "mystery"
+        ]
+      },
+      "relevant": [
+        "b02",
+        "b06"
+      ]
+    },
+    {
+      "id": "train-4",
+      "preferences": {
+        "age": 10,
+        "kind": "either",
+        "topics": [
+          "engineering"
+        ]
+      },
+      "relevant": [
+        "b05",
+        "b07",
+        "v02",
+        "v06"
+      ]
+    },
+    {
+      "id": "train-5",
+      "preferences": {
+        "age": 8,
+        "kind": "either",
+        "topics": [
+          "nature"
+        ]
+      },
+      "relevant": [
+        "b03",
+        "b08",
+        "v05"
+      ]
+    },
+    {
+      "id": "train-6",
+      "preferences": {
+        "age": 10,
+        "kind": "either",
+        "topics": [
+          "ocean"
+        ]
+      },
+      "relevant": [
+        "b04",
+        "v03",
+        "v07"
+      ]
+    },
+    {
+      "id": "train-7",
+      "preferences": {
+        "age": 9,
+        "kind": "either",
+        "topics": [
+          "animals"
+        ]
+      },
+      "relevant": [
+        "b03",
+        "v04"
+      ]
+    },
+    {
+      "id": "train-8",
+      "preferences": {
+        "age": 9,
+        "kind": "either",
+        "topics": [
+          "adventure",
+          "ocean"
+        ]
+      },
+      "relevant": [
+        "b04",
+        "v04"
+      ]
+    },
+    {
+      "id": "train-9",
+      "preferences": {
+        "age": 10,
+        "kind": "either",
+        "topics": [
+          "space",
+          "engineering"
+        ]
+      },
+      "relevant": [
+        "v02"
+      ]
+    },
+    {
+      "id": "train-10",
+      "preferences": {
+        "age": 9,
+        "kind": "video",
+        "topics": [
+          "nature",
+          "animals"
+        ]
+      },
+      "relevant": [
+        "v05"
+      ]
+    },
+    {
+      "id": "train-11",
+      "preferences": {
+        "age": 10,
+        "kind": "book",
+        "topics": [
+          "nature",
+          "mystery"
+        ]
+      },
+      "relevant": [
+        "b06"
+      ]
+    },
+    {
+      "id": "train-12",
+      "preferences": {
+        "age": 11,
+        "kind": "either",
+        "topics": [
+          "mystery"
+        ]
+      },
+      "relevant": [
+        "b02",
+        "b06",
+        "v07"
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "test-1",
+      "preferences": {
+        "age": 9,
+        "kind": "video",
+        "topics": [
+          "space"
+        ]
+      },
+      "relevant": [
+        "v01"
+      ]
+    },
+    {
+      "id": "test-2",
+      "preferences": {
+        "age": 12,
+        "kind": "either",
+        "topics": [
+          "engineering"
+        ]
+      },
+      "relevant": [
+        "b05",
+        "v06"
+      ]
+    },
+    {
+      "id": "test-3",
+      "preferences": {
+        "age": 8,
+        "kind": "either",
+        "topics": [
+          "ocean",
+          "animals"
+        ]
+      },
+      "relevant": [
+        "b04",
+        "v03",
+        "v04"
+      ]
+    },
+    {
+      "id": "test-4",
+      "preferences": {
+        "age": 11,
+        "kind": "book",
+        "topics": [
+          "engineering",
+          "mystery"
+        ]
+      },
+      "relevant": [
+        "b07"
+      ]
+    },
+    {
+      "id": "test-5",
+      "preferences": {
+        "age": 7,
+        "kind": "either",
+        "topics": [
+          "nature"
+        ]
+      },
+      "relevant": [
+        "b03",
+        "b08",
+        "v05"
+      ]
+    },
+    {
+      "id": "test-6",
+      "preferences": {
+        "age": 10,
+        "kind": "video",
+        "topics": [
+          "space",
+          "adventure"
+        ]
+      },
+      "relevant": [
+        "v08"
+      ]
+    }
+  ]
+}

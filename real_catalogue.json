@@ -1,0 +1,208 @@
+[
+  {
+    "id": "real-wild-robot",
+    "title": "The Wild Robot",
+    "kind": "book",
+    "description": "A stranded robot learns how to survive on an island by watching and befriending its animals.",
+    "topics": [
+      "engineering",
+      "animals",
+      "adventure"
+    ],
+    "min_age": 8,
+    "max_age": 12,
+    "url": "https://www.hachettebookgroup.com/titles/peter-brown/9780316581097/9780316581097/",
+    "metadata": {
+      "author": "Peter Brown",
+      "publisher": "Little, Brown Books for Young Readers",
+      "published_year": 2024,
+      "pages": 320,
+      "isbn": "9780316581097",
+      "age_source": "https://www.hachettebookgroup.com/titles/peter-brown/9780316581097/9780316581097/"
+    }
+  },
+  {
+    "id": "real-dinosaurs-before-dark",
+    "title": "Dinosaurs Before Dark",
+    "kind": "book",
+    "description": "A magic tree house sends Jack and Annie back to the age of dinosaurs.",
+    "topics": [
+      "animals",
+      "adventure"
+    ],
+    "min_age": 6,
+    "max_age": 9,
+    "url": "https://www.penguinrandomhouse.com/books/125113/dinosaurs-before-dark-by-mary-pope-osborne-illustrated-by-sal-murdocca/",
+    "metadata": {
+      "author": "Mary Pope Osborne",
+      "publisher": "Random House Books for Young Readers",
+      "published_year": 1992,
+      "pages": 80,
+      "isbn": "9780679824114",
+      "age_source": "https://www.penguinrandomhouse.com/books/125113/dinosaurs-before-dark-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    }
+  },
+  {
+    "id": "real-midnight-on-the-moon",
+    "title": "Midnight on the Moon",
+    "kind": "book",
+    "description": "Jack and Annie travel to a future moon base and search for a clue to free their friend.",
+    "topics": [
+      "space",
+      "adventure",
+      "mystery"
+    ],
+    "min_age": 6,
+    "max_age": 9,
+    "url": "https://www.penguinrandomhouse.com/books/125151/midnight-on-the-moon-by-mary-pope-osborne-illustrated-by-sal-murdocca/",
+    "metadata": {
+      "author": "Mary Pope Osborne",
+      "publisher": "Random House Books for Young Readers",
+      "published_year": 1996,
+      "pages": 80,
+      "isbn": "9780679863748",
+      "age_source": "https://www.penguinrandomhouse.com/books/125151/midnight-on-the-moon-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    }
+  },
+  {
+    "id": "real-dolphins-at-daybreak",
+    "title": "Dolphins at Daybreak",
+    "kind": "book",
+    "description": "The tree house takes Jack and Annie to a coral reef, where they explore from a small submarine.",
+    "topics": [
+      "ocean",
+      "animals",
+      "adventure"
+    ],
+    "min_age": 6,
+    "max_age": 9,
+    "url": "https://www.penguinrandomhouse.com/books/125152/dolphins-at-daybreak-by-mary-pope-osborne-illustrated-by-sal-murdocca/",
+    "metadata": {
+      "author": "Mary Pope Osborne",
+      "publisher": "Random House Books for Young Readers",
+      "published_year": 1997,
+      "pages": 80,
+      "isbn": "9780679883388",
+      "age_source": "https://www.penguinrandomhouse.com/books/125152/dolphins-at-daybreak-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    }
+  },
+  {
+    "id": "real-afternoon-on-the-amazon",
+    "title": "Afternoon on the Amazon",
+    "kind": "book",
+    "description": "Jack and Annie explore the Amazon rainforest and encounter its wildlife as they try to find their way back.",
+    "topics": [
+      "nature",
+      "animals",
+      "adventure"
+    ],
+    "min_age": 6,
+    "max_age": 9,
+    "url": "https://www.penguinrandomhouse.com/books/125149/afternoon-on-the-amazon-by-mary-pope-osborne-illustrated-by-sal-murdocca/",
+    "metadata": {
+      "author": "Mary Pope Osborne",
+      "publisher": "Random House Books for Young Readers",
+      "published_year": 1995,
+      "pages": 80,
+      "isbn": "9780679863724",
+      "age_source": "https://www.penguinrandomhouse.com/books/125149/afternoon-on-the-amazon-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    }
+  },
+  {
+    "id": "real-nasa-launching-into-space",
+    "title": "How Do We Launch Things Into Space?",
+    "kind": "video",
+    "description": "See how rockets push against gravity to carry spacecraft away from Earth.",
+    "topics": [
+      "engineering",
+      "space"
+    ],
+    "min_age": 8,
+    "max_age": 11,
+    "url": "https://spaceplace.nasa.gov/launching-into-space/en/",
+    "metadata": {
+      "channel": "NASA Space Place",
+      "age_source": "https://science.nasa.gov/sciact-team/spaceplace/",
+      "age_source_label": "NASA’s elementary audience guidance",
+      "video_file": "https://spaceplace.nasa.gov/review/launching-into-space/how-do-we-launch-things-into-space_1920x1080.mp4",
+      "genre": "educational"
+    }
+  },
+  {
+    "id": "real-nasa-nebula",
+    "title": "What Is a Nebula?",
+    "kind": "video",
+    "description": "Explore the clouds of gas and dust where some new stars begin to form.",
+    "topics": [
+      "space"
+    ],
+    "min_age": 8,
+    "max_age": 11,
+    "url": "https://spaceplace.nasa.gov/nebula/en/",
+    "metadata": {
+      "channel": "NASA Space Place",
+      "age_source": "https://science.nasa.gov/sciact-team/spaceplace/",
+      "age_source_label": "NASA’s elementary audience guidance",
+      "video_file": "https://spaceplace.nasa.gov/review/nebula/what-is-a-nebula_1920x1080.mp4",
+      "genre": "educational"
+    }
+  },
+  {
+    "id": "real-nasa-eclipse-snap",
+    "title": "What Is a Solar Eclipse?",
+    "kind": "video",
+    "description": "See how the Moon can block sunlight and cast a shadow across Earth.",
+    "topics": [
+      "space"
+    ],
+    "min_age": 8,
+    "max_age": 11,
+    "url": "https://spaceplace.nasa.gov/eclipse-snap/en/",
+    "metadata": {
+      "channel": "NASA Space Place",
+      "age_source": "https://science.nasa.gov/sciact-team/spaceplace/",
+      "age_source_label": "NASA’s elementary audience guidance",
+      "video_file": "https://spaceplace.nasa.gov/review/eclipse-snap/what-is-a-solar-eclipse_1920x1080.mp4",
+      "genre": "educational"
+    }
+  },
+  {
+    "id": "real-nasa-water",
+    "title": "How Much Water Is on Earth?",
+    "kind": "video",
+    "description": "Find out where Earth's water is stored, from the oceans to ice and underground.",
+    "topics": [
+      "ocean",
+      "nature"
+    ],
+    "min_age": 8,
+    "max_age": 11,
+    "url": "https://spaceplace.nasa.gov/water/en/",
+    "metadata": {
+      "channel": "NASA Space Place",
+      "age_source": "https://science.nasa.gov/sciact-team/spaceplace/",
+      "age_source_label": "NASA’s elementary audience guidance",
+      "video_file": "https://spaceplace.nasa.gov/review/water/how-much-water-is-on-earth_1920x1080.mp4",
+      "genre": "educational"
+    }
+  },
+  {
+    "id": "real-nasa-blue-sky",
+    "title": "Why Is the Sky Blue?",
+    "kind": "video",
+    "description": "Learn what happens when sunlight meets gases and tiny particles in Earth's atmosphere.",
+    "topics": [
+      "nature"
+    ],
+    "min_age": 8,
+    "max_age": 11,
+    "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+    "metadata": {
+      "channel": "NASA Space Place",
+      "age_source": "https://science.nasa.gov/sciact-team/spaceplace/",
+      "age_source_label": "NASA’s elementary audience guidance",
+      "video_file": "https://spaceplace.nasa.gov/review/blue-sky/why-is-the-sky-blue_1920x1080.mp4",
+      "genre": "educational"
+    }
+  }
+]

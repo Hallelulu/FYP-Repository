@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ 'Create an account' if registering else 'Sign in' }} | ChatterBox</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='chatterbox.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="/"><img class="brand-mark" src="{{ url_for('static', filename='chatterbox.png') }}" width="40" height="40" alt="">ChatterBox</a>
+      <nav aria-label="Main navigation">
+        <a href="/#chat">Chat</a>
+        <a href="/#browse">Browse</a>
+      </nav>
+    </div>
+  </header>
+  <main class="auth-main">
+    <section class="surface auth-card">
+      <h1>{{ 'Create an account' if registering else 'Sign in' }}</h1>
+      {% if not registering and request.args.get('created') == '1' %}
+      <p role="status" class="auth-success">Account created. You can now sign in.</p>
+      {% endif %}
+      <form id="auth-form" data-mode="{{ 'register' if registering else 'login' }}">
+        <label>Username
+          <input name="username" autocomplete="username" required maxlength="32">
+        </label>
+        <label>Password
+          <input name="password" type="password" autocomplete="{{ 'new-password' if registering else 'current-password' }}" required maxlength="128" {% if registering %}minlength="10"{% endif %}>
+        </label>
+        {% if registering %}
+        <p class="meta">Use at least 10 characters for your password.</p>
+        <label>Display name (optional)
+          <input name="name" autocomplete="nickname" maxlength="60">
+        </label>
+        <label class="checkbox-field">
+          <input name="parent_for_child" type="checkbox" aria-controls="parent-confirmation">
+          <span>I’m a parent or guardian creating this account for a child.</span>
+        </label>
+        <label class="checkbox-field" id="parent-confirmation" hidden>
+          <input name="parent_adult" type="checkbox" disabled>
+          <span>I confirm I’m 18 or older.</span>
+        </label>
+        <label><span id="age-label">Child’s age (optional)</span>
+          <select name="age" aria-labelledby="age-label">
+            <option value="">Choose age</option>
+            {% for age in range(6, 13) %}<option value="{{ age }}">{{ age }}</option>{% endfor %}
+          </select>
+        </label>
+        {% endif %}
+        <p id="notice" role="alert"></p>
+        <button class="primary" type="submit">{{ 'Create account' if registering else 'Sign in' }}</button>
+      </form>
+      {% if registering %}
+      <p class="auth-switch">Already have an account? <a href="/sign-in">Sign in</a></p>
+      {% else %}
+      <p class="auth-switch">New to ChatterBox? <a href="/register">Create an account</a></p>
+      {% endif %}
+    </section>
+  </main>
+</body>
+</html>
